@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ruído - Beat</title>
+
+<style>
+
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:linear-gradient(180deg,#0a0a0a,#1a1a1a);
+  color:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  flex-direction:column;
+  text-align:center;
+  overflow-x:hidden;
+}
+
+.container{
+  max-width:900px;
+  padding:40px 20px;
+}
+
+.beat-img{
+  width:100%;
+  max-width:500px;
+  border-radius:12px;
+  box-shadow:0 0 40px rgba(0,0,0,0.8);
+}
+
+h1{
+  font-size:48px;
+  margin-top:25px;
+  letter-spacing:3px;
+}
+
+.info{
+  margin-top:10px;
+  font-size:18px;
+  color:#ccc;
+}
+
+/* BOTÃO ORIGINAL */
+
+.download-btn{
+  display:inline-block;
+  margin-top:40px;
+  padding:3px;
+  border-radius:50px;
+  background:conic-gradient(
+    from var(--angle),
+    #00ff88,
+    #00aaff,
+    #ff3bd4,
+    #00ff88
+  );
+  animation:girarCores 3s linear infinite;
+  box-shadow:
+    0 0 10px rgba(0,255,170,0.5),
+    0 0 15px rgba(0,170,255,0.4),
+    0 0 20px rgba(255,60,210,0.4);
+  text-decoration:none;
+}
+
+.download-btn span{
+  display:block;
+  background:white;
+  color:black;
+  padding:16px 42px;
+  border-radius:50px;
+  font-size:18px;
+  font-weight:bold;
+}
+
+@property --angle{
+  syntax:"<angle>";
+  initial-value:0deg;
+  inherits:false;
+}
+
+@keyframes girarCores{
+  to{
+    --angle:360deg;
+  }
+}
+
+/* barra de aviso */
+
+.marquee{
+  position:fixed;
+  bottom:0;
+  width:100%;
+  background:#111;
+  color:#fff;
+  padding:12px;
+  overflow:hidden;
+  white-space:nowrap;
+}
+
+.marquee span{
+  display:inline-block;
+  padding-left:100%;
+  animation:marquee 20s linear infinite;
+  font-size:16px;
+}
+
+@keyframes marquee{
+  0%{transform:translateX(0);}
+  100%{transform:translateX(-100%);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="Ruído.png" class="beat-img">
+
+<h1>RUÍDO</h1>
+
+<div class="info">
+Beatmaker: <b>Agostinho AGT</b><br>
+Ano de criação: <b>2026</b>
+</div>
+
+<!-- BOTÃO DE DOWNLOAD DIRETO -->
+<a class="download-btn" href="Ruído1.rar" download>
+  <span>DOWNLOAD</span>
+</a>
+
+</div>
+
+<div class="marquee">
+<span>
+Depois de adquirir esse material, encontrarás o nosso WhatsApp dentro do arquivo.
+Mande uma mensagem mostrando que já tens o beat adquirido e desse jeito vamos excluir o mesmo beat em todas as plataformas onde divulgamos.
+</span>
+</div>
+
+</body>
+</html>
